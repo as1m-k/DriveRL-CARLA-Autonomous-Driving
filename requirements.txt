@@ -1,0 +1,18 @@
+# ============================================
+# DriveRL — Python Dependencies
+# ============================================
+# Core framework
+torch>=2.2.0
+torchvision>=0.17.0
+
+# Computer vision
+opencv-python>=4.9.0
+
+# Numerical computing
+numpy>=1.26.0
+
+# Visualization
+pygame>=2.5.0
+
+# Note: CARLA Python API must be installed separately.
+# See README.md for instructions.
